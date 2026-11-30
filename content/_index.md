@@ -45,34 +45,34 @@ sections:
   # Showcase personal skills or business features.
   # - Add/remove as many `feature` blocks below as you like.
   # - For available icons, see: https://wowchemy.com/docs/page-builder/#icons
-  # - block: features
-  #   content:
-  #     title: Skills
-  #     items:
-  #     - description:
-  #       icon: git
-  #       icon_pack: custom
-  #       name: Git & GitHub
-  #     - description:
-  #       icon: statistics
-  #       icon_pack: custom
-  #       name: Statistics
-  #     - description:
-  #       icon: calculus
-  #       icon_pack: custom
-  #       name: Calculus
-  #     - description:
-  #       icon: algorithms
-  #       icon_pack: custom
-  #       name: Algorithms
-  #     - description:
-  #       icon: precision
-  #       icon_pack: custom
-  #       name: Precision
-  #     - description:
-  #       icon: bolt-solid
-  #       icon_pack: custom
-  #       name: Fast learner
+  - block: features
+    content:
+      title: Skills
+      items:
+        - name: Backend & APIs
+          icon: code
+          icon_pack: fas
+          description: C# · .NET · ASP.NET Core · Java · Spring Boot · REST · Python · TypeScript
+        - name: Distributed & Event-Driven Systems
+          icon: project-diagram
+          icon_pack: fas
+          description: Microservices · Event-driven architecture · gRPC · AWS SQS · Caching strategies
+        - name: Payments & Open Banking
+          icon: university
+          icon_pack: fas
+          description: PSD2 PIS/AIS integrations · bank-specific payment flows · E2E test strategy
+        - name: Observability & Delivery
+          icon: chart-line
+          icon_pack: fas
+          description: Grafana · HoneyComb · OpenTelemetry · GitOps · CI/CD
+        - name: Cloud, Data & Infrastructure
+          icon: cloud
+          icon_pack: fas
+          description: AWS (SQS, S3) · PostgreSQL · Redis · OpenSearch · Docker · Kubernetes
+        - name: AI-Assisted Engineering
+          icon: robot
+          icon_pack: fas
+          description: Claude Code · ChatGPT · Gemini for testing, refactoring and design review, always validating the output
   - block: experience
     content:
       title: Job Experience
