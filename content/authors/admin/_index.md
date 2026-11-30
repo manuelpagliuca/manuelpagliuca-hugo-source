@@ -7,8 +7,8 @@ first_name: Manuel
 last_name: Pagliuca
 
 # Status emoji
-status:
-  icon: ☕️
+#status:
+  #icon: ☕️
 
 # Is this the primary user of the site?
 superuser: true
@@ -18,21 +18,18 @@ role: Software Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: TrueLayer
-    url: https://truelayer.com/
+  - name: Job Hunting
+    #url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: My interests concern Distributed Systems, Payments, Artificial Intelligence.
+bio: My interests concern Artificial Intelligence, Fintech and Math.
 
 # Interests to show in About widget
 interests:
-  - Distributed Systems
-  - Payments
-  - Algorithms
-  - Problem Solving
-  - Computer Graphics
-  - Mathematics
+  - Fintech & Payments
   - Artificial Intelligence
+  - Distributed Systems
+  - Mathematics
 
 # Education to show in About widget
 education:
@@ -69,9 +66,9 @@ social:
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
-  # - icon: cv
-  #   icon_pack: ai
-  #   link: uploads/CV_SWE.pdf
+  - icon: cv
+    icon_pack: ai
+    link: uploads/CV_SWE.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: 'pagliuca.manuel@gmail.com'
@@ -79,20 +76,18 @@ email: 'pagliuca.manuel@gmail.com'
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 ---
-Hello! 👋🏻 I am Manuel, a Software Engineer.
+Hello dear visitor; I'm Manuel a sofware engineer of italian origin, and this is my portfolio website.
 
-Since an early age, I've had a passion for computers and videogames.
+The idea behind this space is to share with the world the skills I have acquired throughout academic and professional journey.
 
-During my journey, I developed a strong interest in many fields of this science. My favorites are the following:
+In recent years, I have worked primarily in the fintech sector, and I'm really having a lot of fun.
 
-- **Algorithms & Data Structures**
-- **Distributed Systems**
-- **Computer Graphics**
-- **AI & AI4V**
-- **Computer Vision**
+I always had a strong interest in technology; the technological world of today is vast, but I can say with absolute sincerity that every aspect of it I come into contact with fascinates me.
 
-For this reason, I am a passionate programmer. What I love to do most is design solutions that effectively address problems and then improve their performance. I have worked with several programming languages and see them as tools to help the programmer implement the actual solution, not as the end goal.
+I got my first computer at 8 years old; I was eager to experiment with this incredible tool. It was videogames that drew me into the world of computing, and I have never left it since. For me, it still holds a magical allure and an ability to be completely absorbing; I feel very lucky to had the privilege to study this field and to make it my profession.
 
-This corner of the internet is dedicated to a portfolio showcasing my academic and professional journey. However, it's important to emphasize that this space is not solely about serving as a portfolio. It's also a place where I share personal projects, images, posts, and resources.
+I love solving problems because I love understanding them, and offering solutions that have a concrete impact on the real world makes me feel truly good.
 
-In my leisure time, I take pleasure in activities such as running, weightlifting, reading, and playing the guitar. As passions tend to evolve with time, who knows what the future has in store for me? 🌌
+On this page, you will also find some of my university projects, complete with descriptions and reports; I have decided to share them here because I believe they help highlight the analytical aspects of my profile.
+
+In my free time, I engage in activities such as weightlifting, reading, and playing video games.

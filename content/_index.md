@@ -91,7 +91,8 @@ sections:
           company_logo: "truelayer"
           location: Milan, Italy
           date_start: "2025-11-17"
-          description: Software Engineer in the Consumer Banking Payments (CBP) team, working on integrating banking institutions into TrueLayer's open banking payment infrastructure.
+          date_end: "2026-09-07"
+          description: Software Engineer in the Consumer Banking Payments (CBP) team, working on integrating banking institutions into TrueLayer's open banking payment infrastructure. Integrate the right standard of the PSD2 directive by country  using banks documentations. Led PIS/AIS integration for tier-1 banks from spike to production go-live, building an AIS caching layer and the E2E test strategy; 78k+ successful payments processed in production. Decoupled synchronous bank HTTP calls from the gRPC hot path via Mediator event publishing and polling, removing the main source of gRPC deadline exhaustion on EU/DE payments. Built Grafana dashboards as code via GitOps (gRPC error rate, P50/P90/P99 latency, payment success rate); upgraded 13 microservices to .NET 10 and sped up CI by removing redundant code from the test suite. Extended the provider registry and domain model to onboard enterprise merchants (eBay DE, Shein, Temu, Greentube), implementing bank-specific rules such as creditor address injection and IBAN-less flows.
 
         - title: Software Engineer
           company: Satispay SPA
@@ -124,14 +125,14 @@ sections:
           date_end: "2023-07-01"
           description: Work experience as a Full-Stack Software Engineer, I learned how to work with various stack technologies. I developed several features on the main code base and implemented a script for exchanging sensitive investor information.
 
-        - title: Software Developer Intern
-          company: Altec SRL
-          company_url: "https://www.altecsoftware.com/"
-          company_logo: "altec"
-          location: Arona, Italy
-          date_start: "2021-03-08"
-          date_end: "2021-06-16"
-          description: Internship experience at a company specializing in Air Handling Units, in addition to contributing on the main codebase by developing features, I also developed several tools both for internal use and for the customer.
+        #- title: Software Developer Intern
+        #  company: Altec SRL
+        #  company_url: "https://www.altecsoftware.com/"
+        #  company_logo: "altec"
+        #  location: Arona, Italy
+        #  date_start: "2021-03-08"
+        #  date_end: "2021-06-16"
+        #  description: Internship experience at a company specializing in Air Handling Units, in addition to contributing on the main codebase by developing features, I also developed several tools both for internal use and for the customer.
     design:
       columns: '2'
 
