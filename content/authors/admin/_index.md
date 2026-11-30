@@ -14,15 +14,15 @@ last_name: Pagliuca
 superuser: true
 
 # Role/position/tagline
-role: Software Engineer
+role: Backend Software Engineer · Payments & Distributed Systems
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Unemployed
+  - name: Open to work
     #url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: My interests concern Artificial Intelligence, Fintech and Math.
+bio: Backend engineer in fintech, focused on payments, open banking and distributed systems.
 
 # Interests to show in About widget
 interests:
@@ -76,18 +76,16 @@ email: 'pagliuca.manuel@gmail.com'
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 ---
-Hello dear visitor; I'm Manuel a sofware engineer of italian origin, and this is my portfolio website.
+Hi, I'm Manuel, a backend software engineer of Italian origin, and this is my portfolio website.
 
-The idea behind this space is to share with the world the skills I have acquired throughout academic and professional journey.
+I work primarily in the fintech sector, building payment and open banking systems in C#/.NET and Java. In the past two years I have delivered production integrations with Tier-1 Austrian banks and event-driven pipelines on AWS, owning features end to end, from design to production observability.
 
-In recent years, I have worked primarily in the fintech sector, and I'm really having a lot of fun.
+I love solving problems because I love understanding them, and shipping solutions that have a concrete impact on the real world makes me feel truly good.
 
-I always had a strong interest in technology; the technological world of today is vast, but I can say with absolute sincerity that every aspect of it I come into contact with fascinates me.
+I got my first computer at 8 years old and I was eager to experiment with it. It was video games that drew me into the world of computing, and I have never left it since. It still holds a magical allure for me, and I feel very lucky to have had the privilege to study this field and make it my profession.
 
-I got my first computer at 8 years old; I was eager to experiment with this incredible tool. It was videogames that drew me into the world of computing, and I have never left it since. For me, it still holds a magical allure and an ability to be completely absorbing; I feel very lucky to had the privilege to study this field and to make it my profession.
-
-I love solving problems because I love understanding them, and offering solutions that have a concrete impact on the real world makes me feel truly good.
-
-On this page, you will also find some of my university projects, complete with descriptions and reports; I have decided to share them here because I believe they help highlight the analytical aspects of my profile.
+On this page you will also find some of my university projects, complete with descriptions and reports. I have decided to share them here because I believe they highlight the analytical side of my profile.
 
 In my free time, I engage in activities such as weightlifting, reading, and playing video games.
+
+If you'd like to talk, feel free to [get in touch](/#contact).
