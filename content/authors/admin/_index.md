@@ -18,7 +18,7 @@ role: Software Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: Job Hunting
+  - name: Unemployed
     #url: 
 
 # Short bio (displayed in user profile at end of posts)
