@@ -85,16 +85,24 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        - title: Software Engineer
+        - title: Mid Software Engineer
           company: TrueLayer
           company_url: "https://www.truelayer.com/"
           company_logo: "truelayer"
           location: Milan, Italy
           date_start: "2025-11-17"
           date_end: "2026-09-07"
-          description: Software Engineer in the Consumer Banking Payments (CBP) team, working on integrating banking institutions into TrueLayer's open banking payment infrastructure. Integrate the right standard of the PSD2 directive by country  using banks documentations. Led PIS/AIS integration for tier-1 banks from spike to production go-live, building an AIS caching layer and the E2E test strategy; 78k+ successful payments processed in production. Decoupled synchronous bank HTTP calls from the gRPC hot path via Mediator event publishing and polling, removing the main source of gRPC deadline exhaustion on EU/DE payments. Built Grafana dashboards as code via GitOps (gRPC error rate, P50/P90/P99 latency, payment success rate); upgraded 13 microservices to .NET 10 and sped up CI by removing redundant code from the test suite. Extended the provider registry and domain model to onboard enterprise merchants (eBay DE, Shein, Temu, Greentube), implementing bank-specific rules such as creditor address injection and IBAN-less flows.
+          description: |2-
+            Backend engineer in the Consumer Banking Payments (CBP) team, integrating banking institutions into TrueLayer's open banking payment infrastructure: for each country, I implement the right PSD2 standard starting from the banks' documentation.
 
-        - title: Software Engineer
+            * **Shipped Tier-1 bank integrations end to end.** Led PIS/AIS integration with Tier-1 Austrian banks from spike to production go-live, building an AIS caching layer and the E2E test strategy: **78k+ successful payments** processed in production.
+            * **Hardened the payment hot path.** Refactored the payment execute step to remove the synchronous bank HTTP call from the gRPC hot path, publishing the result via Mediator and polling for completion, to reduce the risk of gRPC deadline exhaustion on EU/DE payments.
+            * **Onboarded enterprise merchants.** Extended the provider registry and domain model to onboard eBay DE, Shein, Temu and Greentube, implementing bank-specific rules such as creditor address injection and IBAN-less flows.
+            * **Observability and platform health.** Built Grafana dashboards as code via GitOps (gRPC error rate, P50/P90/P99 latency, payment success rate); upgraded .NET 10 across core services and fixed a Coverlet performance issue that made the Nordics CI test-and-coverage step extremely slow.
+
+            **Stack:** C# · .NET 10 · gRPC · PostgreSQL · AWS · OpenTelemetry · Grafana · Mediator · GitOps
+
+        - title: Junior Software Engineer
           company: Satispay SPA
           company_url: "https://www.satispay.com/"
           company_logo: "satispay"
@@ -102,19 +110,30 @@ sections:
           date_start: "2024-10-08"
           date_end: "2025-11-12"
           description: |2-
-            Maintained and evolved the CRM microservice, a core ETL pipeline ingesting events from SQS queues and syncing data with Braze, developing 20 data flows for targeted CRM campaigns.
-            Engineered the Loyalty feature ingestion flow, preventing a projected 90% increase in outbound messages through efficient event filtering and flow isolation, and enabling precise targeting with a 70% opt-in rate post-launch.
-            Implemented rate-limiting at the gateway level to protect the reward promotion API, improving p99 latency by 60% during traffic spikes (from 500ms to <250ms).
-            Integrated BNPL events into the transaction list with full support for comments and metadata.
+            Owned the CRM microservice, an ETL pipeline that ingests events from SQS queues and syncs them to Braze to power targeted campaigns.
 
-        - title: Software Engineer Consultant
-          company: Sellinnate SRL
+            * **Built 20 data flows** powering targeted CRM campaigns.
+            * **Protected the main payment topic.** Designed the Loyalty ingestion flow with event filtering and flow isolation, avoiding a projected **90% increase in outbound messages**.
+            * **Drove adoption.** Enabled loyalty-user targeting in CRM campaigns, reaching a **70% opt-in rate** after launch.
+            * **Cut tail latency by 60%.** Added gateway-level rate limiting to the reward promotion API: p99 from 500 ms to under 250 ms during traffic spikes.
+            * Integrated BNPL events into the transaction list, with full support for comments and metadata.
+
+            **Stack:** Java · AWS · PostgreSQL · Braze · Caching strategies · OpenSearch
+
+        - title: CAD Plugin Developer
+          company: Sellinnate SRL (external consultant for Knauf Digital GmbH)
           company_url: "https://sellinnate.com/"
           company_logo: "knauf"
           location: Florence, Italy (Remote)
           date_start: "2023-11-27"
-          date_end: "2024-07-31"
-          description: I held the position of CAD plug-in developer for <a href="https://knauf.com/en" target="_blank">Knauf Digital GmBh</a>, I was responsible for the entire development of Archicad. This included both the development of new features and bug fixes, as well as the CI/CD pipeline for the distribution of this plug-in version.
+          date_end: "2024-08-31"
+          description: |2-
+            CAD plug-in developer for <a href="https://knauf.com/en" target="_blank">Knauf Digital GmbH</a>, working on the Archicad plug-in and the CI/CD pipeline that distributes it.
+
+            * **Halved the installer pipeline time.** Cut the installer CI/CD pipeline from 35 to 15 minutes by removing redundant steps and duplicated code, enabling multiple development iterations per day.
+            * **Kept the plug-in current.** Migrated the codebase to Archicad API v27 and simplified setup procedures, reducing installer configuration time by 30%.
+
+            **Stack:** C++ · Python · YAML · Conan · Boost
 
         - title: Software Engineer Intern
           company: Verve Ventures AG
@@ -122,8 +141,14 @@ sections:
           company_logo: "verve"
           location: Zurich, Switzerland
           date_start: "2023-02-01"
-          date_end: "2023-07-01"
-          description: Work experience as a Full-Stack Software Engineer, I learned how to work with various stack technologies. I developed several features on the main code base and implemented a script for exchanging sensitive investor information.
+          date_end: "2023-08-31"
+          description: |2-
+            Full-stack engineer working on the main codebase across a varied technology stack.
+
+            * **Automated regulatory reporting.** Built a reusable script for AEOI/CRS reporting (automatic exchange of financial account information), generating CRS-compliant XML from 1,200 accounts.
+            * Extended the Azure and AWS file storage services.
+
+            **Stack:** JS/TS · Scala · Angular 14 · GraphQL · RxJS · MongoDB · Azure Cloud Storage · AWS S3
 
         #- title: Software Developer Intern
         #  company: Altec SRL
