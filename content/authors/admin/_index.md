@@ -14,7 +14,7 @@ last_name: Pagliuca
 superuser: true
 
 # Role/position/tagline
-role: Backend Software Engineer · Payments & Distributed Systems
+role: Backend Software Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
