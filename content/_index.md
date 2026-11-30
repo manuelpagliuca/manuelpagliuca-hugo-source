@@ -338,7 +338,7 @@ sections:
     content:
       title: Contact
       subtitle:
-      text: For more information, please feel free to contact me. I am often available 😊
+      text: Please feel free to reach out if you would like any further information. In this regard, I should mention that the phone number was intentionally omitted from this resume to avoid unwanted calls; I therefore invite you to send me an email or contact me via LinkedIn, so that I may provide you with the complete version.
       # Contact (add or remove contact options as necessary)
       email: pagliuca.manuel@gmail.com
       # appointment_url: 'https://calendly.com'
